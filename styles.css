@@ -1,0 +1,142 @@
+body{
+  background-color: lavender;
+}
+
+.card {
+  width: 250px;
+  height: 400px;
+  display: flex;
+  justify-content: space-between;
+  transition: all 0.4s ease;
+  border: 3px solid black;
+  border-radius: 10px;
+  font-weight: bold;
+}
+
+.card:hover {
+  transform: scale(1.05);
+   box-shadow:
+    0 0 10px rgba(255, 215, 0, 0.6),
+    0 0 20px rgba(255, 215, 0, 0.4),
+    0 0 30px rgba(255, 215, 0, 0.2);
+}
+
+
+
+#playing-cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+h2 {
+  text-align: center;
+  font-weight: bold;
+  background-color: #572366;;
+  letter-spacing: 2px;
+  text-shadow: 0 0 10px rgba(255,255,255,0.5);
+}
+
+.left {
+  align-self: flex-start;
+  margin: 10px;
+  padding: 0 10px;
+  font-weight: bold;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+}
+
+.middle {
+  align-self: center;
+  display: flex;
+  flex-direction: column;
+}
+
+.right {
+  align-self: flex-end;
+  margin: 10px;
+  padding: 10px 0;
+  font-weight: bold;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  transform: rotate(180deg);
+}
+
+.middle {
+  margin: 0;
+}
+
+#joon {
+  background-color: #cde7ff;
+  color: black;
+}
+
+#joon:hover {
+  transform: rotate(30deg);
+}
+
+#jin {
+  background-color: #f8c8dc;
+  color: black;
+}
+
+#jin:hover {
+  transform: rotate(-30deg);
+}
+
+#suga {
+  background-color: grey;
+  color: black;
+}
+
+#suga:hover {
+  transform: rotate(30deg);
+}
+
+#jhope {
+  background-color: silver;
+  color: black;
+}
+
+#jhope:hover {
+  transform: rotate(-30deg);
+}
+
+#jimin {
+  background-color: #e6d690;
+  color: black;
+}
+
+#jimin:hover {
+  transform: rotate(30deg);
+}
+
+#v {
+  background-color: #c3d7c0;
+  color: black;
+}
+
+#v:hover {
+  transform: rotate(-30deg);
+}
+
+#guk {
+  background-color: #c8b6d8;
+  color: black;
+}
+
+#guk:hover {
+  transform: rotate(30deg);
+}
+
+#bts {
+  background-color: #c7b07f;
+  color: black;
+}
+
+#bts:hover {
+  transform: rotate(-30deg);
+}
